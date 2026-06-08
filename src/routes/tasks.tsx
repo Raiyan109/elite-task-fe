@@ -8,10 +8,10 @@ import { z } from "zod";
 import { toast } from "sonner";
 import { Plus, Pencil, Trash2, UserPlus, Search, Eye } from "lucide-react";
 import { useAuth } from "../lib/auth";
-import { IProject, ITask, IUser } from "../lib/types";
 import { api } from "../lib/api";
 import { AppShell } from "../components/AppShell";
 import { Modal } from "../components/Modal";
+import type { IProject, ITask, IUser } from "../lib/types";
 
 export const Route = createFileRoute()({
     head: () => ({ meta: [{ title: "Tasks — TaskFlow" }] }),

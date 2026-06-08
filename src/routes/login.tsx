@@ -19,7 +19,7 @@ const schema = z.object({
 });
 type FormData = z.infer<typeof schema>;
 
-function LoginPage() {
+export default function LoginPage() {
     const { login } = useAuth();
     const nav = useNavigate();
     const [loading, setLoading] = useState(false);

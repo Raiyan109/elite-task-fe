@@ -4,9 +4,9 @@ import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { toast } from "sonner";
 import { useAuth } from "../lib/auth";
-import { IUser } from "../lib/types";
 import { api } from "../lib/api";
 import { AppShell } from "../components/AppShell";
+import type { IUser } from "../lib/types";
 
 export const Route = createFileRoute()({
     head: () => ({ meta: [{ title: "Users — TaskFlow" }] }),

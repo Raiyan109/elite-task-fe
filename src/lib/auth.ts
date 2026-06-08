@@ -33,15 +33,15 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         setLoading(false);
     }, []);
 
-    const fetchRole = async (roleId: string) => {
-        try {
-            // Try common role endpoints; fall back to building a permissive role from name.
-            // Backend role isn't exposed via public routes in the spec; derive from id mapping if needed.
-            return null as IRole | null;
-        } catch {
-            return null;
-        }
-    };
+    // const fetchRole = async (roleId: string) => {
+    //     try {
+    //         // Try common role endpoints; fall back to building a permissive role from name.
+    //         // Backend role isn't exposed via public routes in the spec; derive from id mapping if needed.
+    //         return null as IRole | null;
+    //     } catch {
+    //         return null;
+    //     }
+    // };
 
     const persist = (u: IUser, r: IRole | null, t: string) => {
         setToken(t);

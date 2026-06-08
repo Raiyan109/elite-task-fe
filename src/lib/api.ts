@@ -1,7 +1,8 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const BASE_URL =
   (typeof window !== "undefined" && (window as any).__API_URL__) ||
-  "https://elite-task-be.vercel.app/api/v1";
+  // "http://localhost:5001/api/v1";
+"https://elite-task-be.vercel.app/api/v1";
 
 export function getToken(): string | null {
   if (typeof window === "undefined") return null;
